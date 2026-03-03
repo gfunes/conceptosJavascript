@@ -40,4 +40,3 @@ console.log(anio);
 console.log(vacio);
 console.log(dato);
 
-//
